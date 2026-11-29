@@ -1,0 +1,460 @@
+{
+ "weekEnding": "2026-11-27",
+ "published": "2026-11-29T16:55Z",
+ "writer": "template",
+ "strip": "Weekly round-up · week ending Friday 27 November",
+ "clock": "SUN 29 NOV · 16:55 UTC",
+ "ticker": [
+  {
+   "t": "S&P 500",
+   "pct": 1.7
+  },
+  {
+   "t": "NASDAQ",
+   "pct": 0.8
+  },
+  {
+   "t": "Dow Jones",
+   "pct": 3.4
+  },
+  {
+   "t": "FTSE 100",
+   "pct": 3.4
+  },
+  {
+   "t": "Bitcoin",
+   "pct": -1.8
+  },
+  {
+   "t": "PLTR",
+   "pct": 12.0
+  },
+  {
+   "t": "IBM",
+   "pct": 10.8
+  },
+  {
+   "t": "QCOM",
+   "pct": 10.7
+  },
+  {
+   "t": "AMD",
+   "pct": -13.2
+  },
+  {
+   "t": "INTU",
+   "pct": -12.3
+  },
+  {
+   "t": "CRWD",
+   "pct": -10.8
+  }
+ ],
+ "facts": {
+  "weekEnding": "2026-11-27",
+  "indices": [
+   {
+    "name": "S&P 500",
+    "sym": "^GSPC",
+    "pct": 1.7,
+    "last": 7297.49
+   },
+   {
+    "name": "Nasdaq 100",
+    "sym": "^NDX",
+    "pct": 0.8,
+    "last": 26726.39
+   },
+   {
+    "name": "Dow Jones",
+    "sym": "^DJI",
+    "pct": 3.4,
+    "last": 50774.94
+   },
+   {
+    "name": "FTSE 100",
+    "sym": "^FTSE",
+    "pct": 3.4,
+    "last": 10698.8
+   },
+   {
+    "name": "Bitcoin",
+    "sym": "BTC-USD",
+    "pct": -1.8,
+    "last": 60031.21
+   }
+  ],
+  "risers": [
+   {
+    "t": "PLTR",
+    "pct": 12.0,
+    "name": "Palantir"
+   },
+   {
+    "t": "IBM",
+    "pct": 10.8,
+    "name": "International Business Machines"
+   },
+   {
+    "t": "QCOM",
+    "pct": 10.7,
+    "name": "QUALCOMM"
+   }
+  ],
+  "fallers": [
+   {
+    "t": "AMD",
+    "pct": -13.2,
+    "name": "Advanced Micro Devices"
+   },
+   {
+    "t": "INTU",
+    "pct": -12.3,
+    "name": "Intuit"
+   },
+   {
+    "t": "CRWD",
+    "pct": -10.8,
+    "name": "CrowdStrike"
+   }
+  ],
+  "headlines": [
+   {
+    "t": "PLTR",
+    "name": "Palantir",
+    "pct": 12.0,
+    "title": "Prediction: Palantir and Nvidia Will Be Worth This Much by Year-end 2027 (Hint: Only 1 Is a Buy)",
+    "src": "Motley Fool"
+   },
+   {
+    "t": "AMD",
+    "name": "Advanced Micro Devices",
+    "pct": -13.2,
+    "title": "Not Nvidia. Not AMD. This Is the Artificial Intelligence (AI) Chip Stock I'd Buy Before 2027.",
+    "src": "Motley Fool"
+   }
+  ],
+  "momentum": {
+   "holdings": [
+    "MU",
+    "DELL",
+    "MRVL",
+    "INTC",
+    "AMD"
+   ],
+   "invested": true,
+   "names": [
+    "Micron Technology",
+    "Dell",
+    "Marvell Technology",
+    "Intel",
+    "Advanced Micro Devices"
+   ],
+   "nextSwap": "2026-11-30",
+   "leaving": [
+    "MU",
+    "DELL",
+    "MRVL",
+    "INTC",
+    "AMD"
+   ],
+   "joining": []
+  },
+  "crypto": {
+   "holdings": [
+    "NEAR",
+    "ZEC",
+    "ARB",
+    "UNI",
+    "XMR"
+   ],
+   "invested": true,
+   "names": [
+    "NEAR Protocol",
+    "Zcash",
+    "Arbitrum",
+    "Uniswap",
+    "Monero"
+   ],
+   "btcVs200dayPct": -17.0,
+   "nextSwap": "2026-11-30"
+  },
+  "earningsNextWeek": [],
+  "predictionMarkets": [
+   {
+    "title": "Predict.fun FDV above ___ one day after launch?",
+    "odds": [
+     {
+      "label": "$1B",
+      "q": "Predict.fun FDV above $1B one day after launch?",
+      "yes": 47.7,
+      "outcome": "Yes"
+     },
+     {
+      "label": "$800M",
+      "q": "Predict.fun FDV above $800M one day after launch?",
+      "yes": 64.0,
+      "outcome": "Yes"
+     }
+    ]
+   },
+   {
+    "title": "What price will Bitcoin hit in November?",
+    "odds": [
+     {
+      "label": "↓ 57,500",
+      "q": "Will Bitcoin dip to $57,500 in November?",
+      "yes": 33.5,
+      "outcome": "Yes"
+     },
+     {
+      "label": "↑ 62,500",
+      "q": "Will Bitcoin reach $62,500 in November?",
+      "yes": 16.5,
+      "outcome": "Yes"
+     }
+    ]
+   }
+  ],
+  "nextWeek": {
+   "from": "2026-11-30",
+   "to": "2026-12-04"
+  }
+ },
+ "segments": [
+  {
+   "id": "intro",
+   "title": "Weekly round-up",
+   "tag": "WEEKLY",
+   "bar": "Your two-minute market round-up",
+   "text": "Hello, I'm Nova, the Ventryx AI presenter. This is your weekly market round-up for the week ending Friday 27 November.",
+   "graphic": {
+    "type": "intro",
+    "big": "Weekly round-up",
+    "sub": "Week ending Friday 27 November"
+   },
+   "start": 0.0,
+   "end": 8.925
+  },
+  {
+   "id": "markets",
+   "title": "Markets this week",
+   "tag": "WEEKLY",
+   "bar": "Stocks higher on the week",
+   "text": "Here's how the markets closed the week. The S&P 500 finished up 1.7 per cent. The tech-heavy Nasdaq 100 was up 0.8 per cent, and here in London the FTSE 100 ended up 3.4 per cent. Bitcoin was down 1.8 per cent over seven days.",
+   "graphic": {
+    "type": "indices",
+    "rows": [
+     {
+      "name": "S&P 500",
+      "sym": "^GSPC",
+      "pct": 1.7,
+      "last": 7297.49
+     },
+     {
+      "name": "Nasdaq 100",
+      "sym": "^NDX",
+      "pct": 0.8,
+      "last": 26726.39
+     },
+     {
+      "name": "Dow Jones",
+      "sym": "^DJI",
+      "pct": 3.4,
+      "last": 50774.94
+     },
+     {
+      "name": "FTSE 100",
+      "sym": "^FTSE",
+      "pct": 3.4,
+      "last": 10698.8
+     },
+     {
+      "name": "Bitcoin",
+      "sym": "BTC-USD",
+      "pct": -1.8,
+      "last": 60031.21
+     }
+    ]
+   },
+   "start": 9.375,
+   "end": 26.85
+  },
+  {
+   "id": "movers",
+   "title": "Biggest movers",
+   "tag": "STOCKS",
+   "bar": "Palantir leads, Advanced Micro Devices lags",
+   "text": "Among the hundred big US stocks we track, the top riser was Palantir, up 12.0 per cent, followed by International Business Machines and QUALCOMM. At the other end, Advanced Micro Devices fell 13.2 per cent, with Intuit and CrowdStrike also lower.",
+   "graphic": {
+    "type": "movers",
+    "up": [
+     {
+      "t": "PLTR",
+      "pct": 12.0,
+      "name": "Palantir"
+     },
+     {
+      "t": "IBM",
+      "pct": 10.8,
+      "name": "International Business Machines"
+     },
+     {
+      "t": "QCOM",
+      "pct": 10.7,
+      "name": "QUALCOMM"
+     }
+    ],
+    "down": [
+     {
+      "t": "AMD",
+      "pct": -13.2,
+      "name": "Advanced Micro Devices"
+     },
+     {
+      "t": "INTU",
+      "pct": -12.3,
+      "name": "Intuit"
+     },
+     {
+      "t": "CRWD",
+      "pct": -10.8,
+      "name": "CrowdStrike"
+     }
+    ]
+   },
+   "start": 27.3,
+   "end": 44.025
+  },
+  {
+   "id": "news_PLTR",
+   "title": "In the headlines",
+   "tag": "NEWS",
+   "bar": "Palantir up 12.0%",
+   "text": "In the news on Palantir, Motley Fool ran the headline: Prediction: Palantir and Nvidia Will Be Worth This Much by Year-end 2027 (Hint: Only 1 Is a Buy).",
+   "graphic": {
+    "type": "headline",
+    "t": "PLTR",
+    "pct": 12.0,
+    "title": "Prediction: Palantir and Nvidia Will Be Worth This Much by Year-end 2027 (Hint: Only 1 Is a Buy)",
+    "src": "Motley Fool"
+   },
+   "start": 44.475,
+   "end": 55.35
+  },
+  {
+   "id": "news_AMD",
+   "title": "In the headlines",
+   "tag": "NEWS",
+   "bar": "Advanced Micro Devices down 13.2%",
+   "text": "In the news on Advanced Micro Devices, Motley Fool ran the headline: Not Nvidia. Not AMD. This Is the Artificial Intelligence (AI) Chip Stock I'd Buy Before 2027..",
+   "graphic": {
+    "type": "headline",
+    "t": "AMD",
+    "pct": -13.2,
+    "title": "Not Nvidia. Not AMD. This Is the Artificial Intelligence (AI) Chip Stock I'd Buy Before 2027.",
+    "src": "Motley Fool"
+   },
+   "start": 55.8,
+   "end": 67.725
+  },
+  {
+   "id": "momentum",
+   "title": "Momentum top 5",
+   "tag": "VENTRYX",
+   "bar": "The monthly top 5",
+   "text": "On the Ventryx momentum list, this month's five are Micron Technology, Dell, Marvell Technology, Intel and Advanced Micro Devices. As things stand, 5 would drop out at the next swap. The next swap is on Monday 30 November.",
+   "graphic": {
+    "type": "picks",
+    "lead": "This month's holdings",
+    "items": [
+     {
+      "t": "MU"
+     },
+     {
+      "t": "DELL"
+     },
+     {
+      "t": "MRVL"
+     },
+     {
+      "t": "INTC"
+     },
+     {
+      "t": "AMD"
+     }
+    ],
+    "note": "Next swap: Mon 30 Nov"
+   },
+   "start": 68.175,
+   "end": 82.4
+  },
+  {
+   "id": "crypto",
+   "title": "Crypto top 5",
+   "tag": "CRYPTO",
+   "bar": "Experimental: high risk",
+   "text": "In crypto, our experimental top five are NEAR Protocol, Zcash, Arbitrum, Uniswap and Monero, with Bitcoin 17 per cent below its two-hundred-day average.",
+   "graphic": {
+    "type": "picks",
+    "lead": "Experimental crypto holdings",
+    "items": [
+     {
+      "t": "NEAR"
+     },
+     {
+      "t": "ZEC"
+     },
+     {
+      "t": "ARB"
+     },
+     {
+      "t": "UNI"
+     },
+     {
+      "t": "XMR"
+     }
+    ],
+    "note": "High risk: you could lose all the money you put in."
+   },
+   "start": 82.85,
+   "end": 94.175
+  },
+  {
+   "id": "outlook",
+   "title": "Next week",
+   "tag": "OUTLOOK",
+   "bar": "The week ahead: 30-4 December",
+   "text": "Looking ahead to the week of Monday 30 November. It's a quieter week for big-company results. And on the prediction market Polymarket, the question \"Predict.fun FDV above $1B one day after launch?\" is trading at about 48 per cent yes. ",
+   "graphic": {
+    "type": "outlook",
+    "rows": [
+     {
+      "k": "Odds",
+      "v": "Predict.fun FDV above $1B one day after launch? 48% yes"
+     },
+     {
+      "k": "Swap",
+      "v": "Momentum swap: Mon 30 Nov"
+     }
+    ]
+   },
+   "start": 94.625,
+   "end": 109.675
+  },
+  {
+   "id": "outro",
+   "title": "That's the week",
+   "tag": "WEEKLY",
+   "bar": "Not financial advice",
+   "text": "That's your round-up. Remember, this is research, not financial advice. I'm Nova. See you next Sunday.",
+   "graphic": {
+    "type": "outro",
+    "big": "See you Sunday",
+    "sub": "Ventryx Weekly · not financial advice"
+   },
+   "start": 110.125,
+   "end": 116.375
+  }
+ ]
+}
