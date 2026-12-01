@@ -1,11 +1,13 @@
 # Personal projects
 
-Shaun Finch's side projects, moved out of the design portfolio (`Shaun-Finch/Design`) in November 2026. Both are works in progress.
+Shaun Finch's side projects, moved out of the design portfolio (`Shaun-Finch/Design`) in November and December 2026. All are works in progress.
+
+The landing page also links to two projects hosted elsewhere: Halvia AI (https://halvia.cloud/) and Gizmo (https://shaun-finch.github.io/Design/gizmo.html).
 
 Live at **https://shaun-finch.github.io/personal-projects/** once GitHub Pages is switched on (Settings → Pages → Deploy from a branch → `main`, `/ (root)`).
 
 ```
-index.html                 Landing page for the two projects
+index.html                 Landing page for the projects
 ventryx.html               Ventryx: opening-bell breakouts, long-term ideas, backtests, crypto, Polymarket, free books, weekly news video
 xovern.html                Xovern: AI security dashboard (sanctions screening, prompt-injection firewall, code checks)
 data/sanctions.json        Sanctions data for Xovern, refreshed daily
